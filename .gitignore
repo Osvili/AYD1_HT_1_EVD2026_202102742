@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno y sistema
+.env
+.DS_Store
