@@ -10,7 +10,7 @@ def obtener_info():
     return jsonify(
         {
             "nombre": "Estuardo Osvili Coronado Miranda",
-            "cancion_favorita": "Emptiness Machine",
+            "album_favorito": "Mago de oz; Celtic Land",
         }
     ), 200
 
